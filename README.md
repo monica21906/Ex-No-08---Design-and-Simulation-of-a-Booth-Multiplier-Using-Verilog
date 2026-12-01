@@ -174,7 +174,7 @@ endmodule
 
 ## Simulation Results
 
-
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/74e066bf-6771-4f0e-8f74-cd33eeece912" />
 
 
 
